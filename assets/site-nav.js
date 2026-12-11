@@ -65,7 +65,7 @@
       {
         title: 'Home — Ewunate Assaye Kassaw',
         url: prefix + 'index.html',
-        keywords: 'PhD Candidate IIT Delhi Biomedical Engineering 3D medical image segmentation liver fibrosis CARE BraTS MedImgAnnotator SPARK Academy ADHSN C-DAC Jimma University Gondar Hiwot-Fana assaye738@gmail.com'
+        keywords: 'PhD Candidate IIT Delhi Biomedical Engineering 3D medical image segmentation liver fibrosis CARE BraTS MedImgAnnotator SPARK Academy ADHSN C-DAC Jimma University Gondar Hiwot-Fana aewunate@gmail.com'
       },
       {
         title: 'Awards & Honors',
