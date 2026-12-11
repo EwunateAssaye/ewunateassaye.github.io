@@ -63,7 +63,7 @@
 
     var searchIndex = [
       {
-        title: 'Home — Ewunate Assaye Kassaw',
+        title: 'Home, Ewunate Assaye Kassaw',
         url: prefix + 'index.html',
         keywords: 'PhD Candidate IIT Delhi Biomedical Engineering 3D medical image segmentation liver fibrosis CARE BraTS MedImgAnnotator SPARK Academy ADHSN C-DAC Jimma University Gondar Hiwot-Fana aewunate@gmail.com'
       },
@@ -73,7 +73,7 @@
         keywords: 'MICCAI 2026 CARE Challenge Liver Segmentation Best Performance Award CARE-Liver LiSeg Ewunate@MedImg MICCAI 2025 BraTS Lighthouse Challenge 1st Place Tumor Progression MedImg_SK'
       },
       {
-        title: 'Developed Tools — Overview',
+        title: 'Developed Tools, Overview',
         url: prefix + 'developed-tools.html',
         keywords: 'MedImgAnnotator Medication Non-Adherence Classifier Acute Respiratory Infection Predictor Streamlit Desktop App GitHub'
       },
@@ -98,17 +98,17 @@
         keywords: 'Kassaw MedImgAnnotator arXiv 2611.22450 CARE iterative human-in-the-loop liver Swin UNETR radiomics BraTS fertility rate diabetes adherence khat heart brain metastases EMG ECG muscle fatigue pharmacy acute respiratory MSc Thesis'
       },
       {
-        title: 'Resources — Websites, Conferences & Tutorials',
+        title: 'Resources, Websites, Conferences & Tutorials',
         url: prefix + 'resources/index.html',
         keywords: 'Marie Sklodowska-Curie Actions AFRICAAI NeurIPS ICML ICLR CVPR ICCV MIDL ECCV CVIP IPMI CARS IPCAI RSNA MICCAI ISMRM ISBI MIUA SPIE SIIM SpringerLink Wiley Taylor Francis IEEE Elsevier MDPI Scimago SJR JANE MRI Master Radiopaedia Radiology Masterclass SPARK Academy'
       },
       {
-        title: 'Resources — Challenges & Dataset Repositories',
+        title: 'Resources, Challenges & Dataset Repositories',
         url: prefix + 'resources/challenge-websites.html',
         keywords: 'Medical Image Challenge Tracker Grand challenges MICCAI MRIxFields PhysioNet Synapse Kaggle AMOS CodaLab DKFZ-MIC Zenodo TCIA Hugging Face UCI Stanford AIMI MIDRC ZIMC UK Biobank fastMRI UCSF MNI NITRC Neurodata NIH MedPix IDA OpenNeuro OSF'
       },
       {
-        title: 'Resources — Interesting Research',
+        title: 'Resources, Interesting Research',
         url: prefix + 'resources/interesting-research.html',
         keywords: 'CT segmentation nnInteractive nnU-Net nnFoundation NVIDIA Medical Imaging TotalSegmentator RadWorld MedVTok MedSynV2 medDARE SynthECG'
       },
