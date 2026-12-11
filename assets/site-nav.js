@@ -208,8 +208,8 @@
     var prefix = inSubdir ? '../' : '';
 
     var searchIndex = [
-      { title: 'Ewunate Assaye', url: prefix + 'index.html', keywords: 'Ewunate Assaye Home Education and experience MSc Bio-Instrumentation Engineering BSc Biomedical Engineering Jimma University University of Gondar Hiwot-Fana Specialized Hospital Certificates deep learning medical image health care data' },
-      { title: 'Ewunate Assaye - About', url: prefix + 'about.html', keywords: 'Education and experience MSc Bio-Instrumentation Engineering BSc Biomedical Engineering Jimma University University of Gondar Hiwot-Fana Specialized Hospital Certificates deep learning medical image health care data' },
+      { title: 'Ewunate Assaye', url: prefix + 'index.html', keywords: 'Ewunate Assaye Kassaw PhD Candidate IIT Delhi Biomedical Engineering 3D medical image segmentation liver fibrosis CARE BraTS MedImgAnnotator SPARK Academy Jimma University Gondar Hiwot-Fana' },
+      { title: 'Ewunate Assaye - About', url: prefix + 'about.html', keywords: 'Ewunate Assaye Kassaw PhD Candidate IIT Delhi Biomedical Engineering Education Experience Training Mentorship SPARK Academy ADHSN C-DAC Jimma University Gondar Hiwot-Fana' },
       { title: 'Ewunate Assaye - Awards', url: prefix + 'awards.html', keywords: 'Won MICCAI 2026 CARE Challenge Liver Segmentation Award CARE-Liver LiSeg Best Performance Award Certificate Team Ewunate@MedImg task Won MICCAI 2025 BraTS Challenge Tumor Progression Award' },
       { title: 'Ewunate Assaye - Developed tools', url: prefix + 'developed-tools.html', keywords: 'Developed tools MedImgAnnotator Medication Non-adherence classifier Acute respiratory infection predictor' },
       { title: 'Ewunate Assaye - MedImgAnnotator', url: prefix + 'developed-tools/medimgannotator.html', keywords: 'MedImgAnnotator batch-annotation preprocessing tool medical images volumes Python plugins MICCAI 2026 CARE Liver Challenge 6412 MR volumes' },
