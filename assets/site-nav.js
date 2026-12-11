@@ -204,7 +204,7 @@
 
     var inSubdir =
       window.location.pathname.indexOf('/developed-tools/') !== -1 ||
-      window.location.pathname.indexOf('/snacks/') !== -1;
+      window.location.pathname.indexOf('/resources/') !== -1;
     var prefix = inSubdir ? '../' : '';
 
     var searchIndex = [
@@ -217,9 +217,9 @@
       { title: 'Ewunate Assaye - Acute respiratory Infection', url: prefix + 'developed-tools/acute-respiratory-infection.html', keywords: 'Automatic demographic information based acute respiratory infection predictor AI app aridetector streamlit' },
       { title: 'Ewunate Assaye - Publications', url: prefix + 'publications.html', keywords: 'Publications Kassaw Iterative human-in-the-loop learning liver Swin UNETR radiomics fertility rate Ethiopia type 2 diabetes khat chewing heart activity brain metastases EMG ECG muscle fatigue pharmacies MSc Thesis unsafe sexual behavior unintended pregnancy viral load suppression HIV acute respiratory infections' },
       { title: 'Ewunate Assaye - Extracurricular activities', url: prefix + 'extracurricular-activities.html', keywords: 'Extracurricular activities Cycling India gate Leopard hills Running Strava Hiking Himachal Pradesh Simien Mountains Playing football IIT Delhi Playing basketball Jimma' },
-      { title: 'Snacks - Best websites and links', url: prefix + 'snacks/best-websites-and-links.html', keywords: 'Snacks Fellowship and research opportunity sites Marie Sklodowska-Curie Actions AFRICAAI Conference sites ICLR NeurIPS MIDL CVPR ICCV ECCV MICCAI ISMRM ISBI Journal match Finders SpringerLink Wiley Elsevier IEEE Scimago Journal of Imaging Informatics in Medicine Cover letter MRI physics Radiology tutorials SPARK Academy' },
-      { title: 'Snacks - Challenge websites', url: prefix + 'snacks/challenge-websites.html', keywords: 'Snacks Medical image segmentation and analysis challenge websites Grand challenges MICCAI MRIxFields Physionet Synapse Kaggle AMOS Codalab Datasets repositories DKFZ-MIC dataset tracker Zenodo TCIA Hugging Face UCI Stanford AIMI MIDRC UK Biobank fastMRI Openneuro' },
-      { title: 'Snacks - Interesting researchs', url: prefix + 'snacks/interesting-researchs.html', keywords: 'Snacks Interesting researchs CT segmentation model nnInteractive nnUnet nnFoundation NVIDIA Medical Imaging TotalSegmentator RadWorld MedVTok MedSynV2 medDARE SynthECG' }
+      { title: 'Resources - Best websites and links', url: prefix + 'resources/best-websites-and-links.html', keywords: 'Resources Fellowship and research opportunity sites Marie Sklodowska-Curie Actions AFRICAAI Conference sites ICLR NeurIPS MIDL CVPR ICCV ECCV MICCAI ISMRM ISBI Journal match Finders SpringerLink Wiley Elsevier IEEE Scimago Journal of Imaging Informatics in Medicine Cover letter MRI physics Radiology tutorials SPARK Academy' },
+      { title: 'Resources - Challenge websites', url: prefix + 'resources/challenge-websites.html', keywords: 'Resources Medical image segmentation and analysis challenge websites Grand challenges MICCAI MRIxFields Physionet Synapse Kaggle AMOS Codalab Datasets repositories DKFZ-MIC dataset tracker Zenodo TCIA Hugging Face UCI Stanford AIMI MIDRC UK Biobank fastMRI Openneuro' },
+      { title: 'Resources - Interesting researchs', url: prefix + 'resources/interesting-researchs.html', keywords: 'Resources Interesting researchs CT segmentation model nnInteractive nnUnet nnFoundation NVIDIA Medical Imaging TotalSegmentator RadWorld MedVTok MedSynV2 medDARE SynthECG' }
     ];
 
     if (openSearchBtn && searchBanner) {
