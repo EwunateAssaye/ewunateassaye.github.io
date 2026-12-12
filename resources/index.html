@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/style.css?v=1">
+    <link rel="stylesheet" href="../assets/style.css?v=2">
     <title>Resources: Ewunate Assaye Kassaw</title>
   </head>
   <body>
@@ -38,7 +38,17 @@
               </ul>
             </li>
             <li class="nav-item"><a class="nav-link" href="../publications.html">Publications</a></li>
-            <li class="nav-item"><a class="nav-link active" href="../resources/index.html">Resources</a></li>
+            <li class="nav-item nav-dropdown" data-open="false">
+              <a class="nav-link active" href="../resources/index.html">Resources</a>
+              <button type="button" class="nav-chevron-btn" data-dropdown-toggle aria-label="Toggle resources submenu" aria-haspopup="true" aria-expanded="false">
+                <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-link active" href="../resources/index.html">Websites &amp; Links</a></li>
+                <li><a class="dropdown-link" href="../resources/challenge-websites.html">Challenges &amp; Datasets</a></li>
+                <li><a class="dropdown-link" href="../resources/interesting-research.html">Interesting Research</a></li>
+              </ul>
+            </li>
             <li class="nav-item"><a class="nav-link" href="../extracurricular-activities.html">Activities</a></li>
           </ul>
         </nav>
@@ -73,7 +83,14 @@
           </ul>
         </li>
         <li><a class="" href="../publications.html">Publications</a></li>
-        <li><a class="active" href="../resources/index.html">Resources</a></li>
+        <li>
+          <a class="" href="../resources/index.html">Resources</a>
+          <ul class="mobile-sub-list">
+            <li><a class="active" href="../resources/index.html">Websites &amp; Links</a></li>
+            <li><a class="" href="../resources/challenge-websites.html">Challenges &amp; Datasets</a></li>
+            <li><a class="" href="../resources/interesting-research.html">Interesting Research</a></li>
+          </ul>
+        </li>
         <li><a class="" href="../extracurricular-activities.html">Activities</a></li>
       </ul>
     </aside>
@@ -105,55 +122,76 @@
 
       <section aria-labelledby="fellowships-heading">
         <h2 id="fellowships-heading">Fellowships &amp; Mentorship Opportunities</h2>
-        <ol class="clean-list">
-          <li><a href="https://marie-sklodowska-curie-actions.ec.europa.eu/" target="_blank" rel="noopener">Marie Skłodowska-Curie Actions</a></li>
-          <li><a href="https://africai.org/mentorship-2027/" target="_blank" rel="noopener">AFRICAAI Mentorship</a></li>
+        <ol class="annotated-list">
+          <li>
+            <a href="https://marie-sklodowska-curie-actions.ec.europa.eu/" target="_blank" rel="noopener">Marie Skłodowska-Curie Actions</a>
+            <div class="item-desc">European Union research fellowships supporting doctoral training and postdoctoral mobility.</div>
+          </li>
+          <li>
+            <a href="https://africai.org/mentorship-2027/" target="_blank" rel="noopener">AFRICAI Mentorship</a>
+            <div class="item-desc">African Network for Artificial Intelligence in Biomedical Imaging mentorship awards (2027 Cohort).</div>
+          </li>
         </ol>
       </section>
 
       <section aria-labelledby="conferences-heading">
         <h2 id="conferences-heading">Conference Sites</h2>
-        <ul class="two-col-list">
-          <li><a href="https://neurips.cc/" target="_blank" rel="noopener">NeurIPS</a></li>
-          <li><a href="https://cars-int.org/authors-information/" target="_blank" rel="noopener">CARS</a></li>
-          <li><a href="https://icml.cc/" target="_blank" rel="noopener">ICML</a></li>
-          <li><a href="https://sites.google.com/view/ipcai2027/home?authuser=0" target="_blank" rel="noopener">IPCAI</a></li>
-          <li><a href="https://iclr.cc/" target="_blank" rel="noopener">ICLR</a></li>
-          <li><a href="https://www.rsna.org/" target="_blank" rel="noopener">RSNA</a></li>
-          <li><a href="https://cvpr.thecvf.com/" target="_blank" rel="noopener">CVPR</a></li>
-          <li><a href="https://miccai.org/" target="_blank" rel="noopener">MICCAI</a></li>
-          <li><a href="https://iccv.thecvf.com/" target="_blank" rel="noopener">ICCV</a></li>
-          <li><a href="https://www.ismrm.org/" target="_blank" rel="noopener">ISMRM</a></li>
-          <li><a href="https://www.midl.io/" target="_blank" rel="noopener">MIDL</a></li>
-          <li><a href="https://signalprocessingsociety.org/tags/isbi" target="_blank" rel="noopener">ISBI</a></li>
-          <li><a href="https://eccv.ecva.net/" target="_blank" rel="noopener">ECCV</a></li>
-          <li><a href="https://www.ucd.ie/medicine/miua2026/" target="_blank" rel="noopener">MIUA</a></li>
-          <li><a href="https://cvip2026.nitc.ac.in/index.html" target="_blank" rel="noopener">CVIP</a></li>
-          <li><a href="https://spie.org/conferences-and-exhibitions/medical-imaging" target="_blank" rel="noopener">SPIE Medical Imaging</a></li>
-          <li><a href="https://2027.ipmi-conf.org/" target="_blank" rel="noopener">IPMI</a></li>
-          <li><a href="https://siim.org/" target="_blank" rel="noopener">SIIM-CAIMI</a></li>
-        </ul>
+        <div class="card-grid">
+          <div class="card">
+            <h3>AI, Machine Learning &amp; Computer Vision</h3>
+            <ul class="resource-card-list">
+              <li><a href="https://neurips.cc/" target="_blank" rel="noopener">NeurIPS</a></li>
+              <li><a href="https://icml.cc/" target="_blank" rel="noopener">ICML</a></li>
+              <li><a href="https://iclr.cc/" target="_blank" rel="noopener">ICLR</a></li>
+              <li><a href="https://cvpr.thecvf.com/" target="_blank" rel="noopener">CVPR</a></li>
+              <li><a href="https://iccv.thecvf.com/" target="_blank" rel="noopener">ICCV</a></li>
+              <li><a href="https://eccv.ecva.net/" target="_blank" rel="noopener">ECCV</a></li>
+              <li><a href="https://cvip2026.nitc.ac.in/index.html" target="_blank" rel="noopener">CVIP</a></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Medical Imaging &amp; Radiology</h3>
+            <ul class="resource-card-list">
+              <li><a href="https://cars-int.org/authors-information/" target="_blank" rel="noopener">CARS</a></li>
+              <li><a href="https://sites.google.com/view/ipcai2027/home?authuser=0" target="_blank" rel="noopener">IPCAI</a></li>
+              <li><a href="https://www.rsna.org/" target="_blank" rel="noopener">RSNA</a></li>
+              <li><a href="https://miccai.org/" target="_blank" rel="noopener">MICCAI</a></li>
+              <li><a href="https://www.ismrm.org/" target="_blank" rel="noopener">ISMRM</a></li>
+              <li><a href="https://signalprocessingsociety.org/tags/isbi" target="_blank" rel="noopener">ISBI</a></li>
+              <li><a href="https://www.midl.io/" target="_blank" rel="noopener">MIDL</a></li>
+              <li><a href="https://2027.ipmi-conf.org/" target="_blank" rel="noopener">IPMI</a></li>
+              <li><a href="https://www.ucd.ie/medicine/miua2026/" target="_blank" rel="noopener">MIUA</a></li>
+              <li><a href="https://spie.org/conferences-and-exhibitions/medical-imaging" target="_blank" rel="noopener">SPIE Medical Imaging</a></li>
+              <li><a href="https://siim.org/" target="_blank" rel="noopener">SIIM-CAIMI</a></li>
+            </ul>
+          </div>
+        </div>
       </section>
 
       <section aria-labelledby="journal-tools-heading">
         <h2 id="journal-tools-heading">Research Tools</h2>
-        <h3>Journal Match Finders</h3>
-        <ol class="clean-list">
-          <li><a href="https://jane.biosemantics.org/index.php" target="_blank" rel="noopener">Journal / Author Name Estimator (JANE)</a></li>
-          <li><a href="https://link.springer.com/journals/journal-finder" target="_blank" rel="noopener">SpringerLink Journal Finder</a> (<a href="https://link.springer.com/journals" target="_blank" rel="noopener">Open Access &amp; Journals Portal</a>)</li>
-          <li><a href="https://journalfinder.wiley.com/search" target="_blank" rel="noopener">Wiley Journal Finder</a> (<a href="https://www.wiley.com/en-in/journal-finder/abstract/" target="_blank" rel="noopener">Abstract Matcher</a>)</li>
-          <li><a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener">Taylor &amp; Francis Journal Suggester</a></li>
-          <li><a href="https://publication-recommender.ieee.org/pubsearch" target="_blank" rel="noopener">IEEE Publication Recommender</a> (<a href="https://publishingportal.ieee.org/app/home" target="_blank" rel="noopener">IEEE Publishing Portal</a>)</li>
-          <li><a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener">Elsevier Journal Finder</a></li>
-          <li><a href="https://www.mdpi.com/about/journalfinder" target="_blank" rel="noopener">MDPI Journal Finder</a></li>
-        </ol>
-
-        <h3>Journal Quality &amp; Ranking Checkers</h3>
-        <ol class="clean-list">
-          <li><a href="https://journalsearches.com/" target="_blank" rel="noopener">Journal Searches (Impact Factor, Ranking &amp; Indexing)</a></li>
-          <li><a href="https://www.scimagojr.com/" target="_blank" rel="noopener">SCImago Journal &amp; Country Rank</a></li>
-          <li><a href="https://www.scimagojr.com/journalrank.php" target="_blank" rel="noopener">SJR: Scientific Journal Rankings</a></li>
-        </ol>
+        <div class="card-grid">
+          <div class="card">
+            <h3>Journal Match Finders</h3>
+            <ol class="resource-card-list">
+              <li><a href="https://jane.biosemantics.org/index.php" target="_blank" rel="noopener">Journal / Author Name Estimator (JANE)</a></li>
+              <li><a href="https://link.springer.com/journals/journal-finder" target="_blank" rel="noopener">SpringerLink Journal Finder</a> <span class="item-meta">(<a href="https://link.springer.com/journals" target="_blank" rel="noopener">Journals Portal</a>)</span></li>
+              <li><a href="https://journalfinder.wiley.com/search" target="_blank" rel="noopener">Wiley Journal Finder</a> <span class="item-meta">(<a href="https://www.wiley.com/en-in/journal-finder/abstract/" target="_blank" rel="noopener">Abstract Matcher</a>)</span></li>
+              <li><a href="https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/" target="_blank" rel="noopener">Taylor &amp; Francis Journal Suggester</a></li>
+              <li><a href="https://publication-recommender.ieee.org/pubsearch" target="_blank" rel="noopener">IEEE Publication Recommender</a> <span class="item-meta">(<a href="https://publishingportal.ieee.org/app/home" target="_blank" rel="noopener">Publishing Portal</a>)</span></li>
+              <li><a href="https://journalfinder.elsevier.com/" target="_blank" rel="noopener">Elsevier Journal Finder</a></li>
+              <li><a href="https://www.mdpi.com/about/journalfinder" target="_blank" rel="noopener">MDPI Journal Finder</a></li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>Journal Quality &amp; Ranking Checkers</h3>
+            <ol class="resource-card-list">
+              <li><a href="https://journalsearches.com/" target="_blank" rel="noopener">Journal Searches</a> <span class="item-meta">(Impact Factor, Ranking &amp; Indexing)</span></li>
+              <li><a href="https://www.scimagojr.com/" target="_blank" rel="noopener">SCImago Journal &amp; Country Rank</a> <span class="item-meta">(Portal)</span></li>
+              <li><a href="https://www.scimagojr.com/journalrank.php" target="_blank" rel="noopener">SJR: Scientific Journal Rankings</a> <span class="item-meta">(Rankings Table)</span></li>
+            </ol>
+          </div>
+        </div>
       </section>
 
       <section aria-labelledby="educational-heading">
@@ -161,11 +199,11 @@
         <ul class="two-col-list">
           <li><a href="https://numiqo.com/tutorial/get-started" target="_blank" rel="noopener">Statistics (numiqo)</a></li>
           <li><a href="https://mrimaster.com/" target="_blank" rel="noopener">MRI Master</a></li>
-          <li><a href="https://www.youtube.com/watch?v=35gfOtjRcic&amp;list=PLPe8yKpf7bFIng5-_hMtu0QIuTr2d5AtA&amp;index=1" target="_blank" rel="noopener">MRI Physics Lectures</a></li>
+          <li><a href="https://www.youtube.com/watch?v=35gfOtjRcic&amp;list=PLPe8yKpf7bFIng5-_hMtu0QIuTr2d5AtA&amp;index=1" target="_blank" rel="noopener">MRI Physics Lectures</a> <span class="item-meta">(YouTube)</span></li>
           <li><a href="https://radiopaedia.org/?lang=us" target="_blank" rel="noopener">Radiopaedia</a></li>
-          <li><a href="https://www.youtube.com/@radiologytutorials" target="_blank" rel="noopener">Radiology Tutorials</a></li>
+          <li><a href="https://www.youtube.com/@radiologytutorials" target="_blank" rel="noopener">Radiology Tutorials</a> <span class="item-meta">(YouTube)</span></li>
           <li><a href="https://mriquestions.com/index.html" target="_blank" rel="noopener">MRI Questions</a></li>
-          <li><a href="https://github.com/SPARK-Academy-2025" target="_blank" rel="noopener">SPARK Academy</a></li>
+          <li><a href="https://github.com/SPARK-Academy-2025" target="_blank" rel="noopener">SPARK Academy</a> <span class="item-meta">(GitHub)</span></li>
           <li><a href="https://www.radiologymasterclass.co.uk/" target="_blank" rel="noopener">Radiology Masterclass</a></li>
         </ul>
       </section>
@@ -197,6 +235,6 @@
       </div>
     </footer>
 
-    <script src="../assets/site-nav.js?v=1"></script>
+    <script src="../assets/site-nav.js?v=2"></script>
   </body>
 </html>

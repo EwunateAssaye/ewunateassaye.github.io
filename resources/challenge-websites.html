@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/style.css?v=1">
+    <link rel="stylesheet" href="../assets/style.css?v=2">
     <title>Challenges &amp; Datasets: Resources</title>
   </head>
   <body>
@@ -38,7 +38,17 @@
               </ul>
             </li>
             <li class="nav-item"><a class="nav-link" href="../publications.html">Publications</a></li>
-            <li class="nav-item"><a class="nav-link active" href="../resources/index.html">Resources</a></li>
+            <li class="nav-item nav-dropdown" data-open="false">
+              <a class="nav-link active" href="../resources/index.html">Resources</a>
+              <button type="button" class="nav-chevron-btn" data-dropdown-toggle aria-label="Toggle resources submenu" aria-haspopup="true" aria-expanded="false">
+                <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-link" href="../resources/index.html">Websites &amp; Links</a></li>
+                <li><a class="dropdown-link active" href="../resources/challenge-websites.html">Challenges &amp; Datasets</a></li>
+                <li><a class="dropdown-link" href="../resources/interesting-research.html">Interesting Research</a></li>
+              </ul>
+            </li>
             <li class="nav-item"><a class="nav-link" href="../extracurricular-activities.html">Activities</a></li>
           </ul>
         </nav>
@@ -73,7 +83,14 @@
           </ul>
         </li>
         <li><a class="" href="../publications.html">Publications</a></li>
-        <li><a class="active" href="../resources/index.html">Resources</a></li>
+        <li>
+          <a class="" href="../resources/index.html">Resources</a>
+          <ul class="mobile-sub-list">
+            <li><a class="" href="../resources/index.html">Websites &amp; Links</a></li>
+            <li><a class="active" href="../resources/challenge-websites.html">Challenges &amp; Datasets</a></li>
+            <li><a class="" href="../resources/interesting-research.html">Interesting Research</a></li>
+          </ul>
+        </li>
         <li><a class="" href="../extracurricular-activities.html">Activities</a></li>
       </ul>
     </aside>
@@ -107,15 +124,15 @@
         <h2 id="challenges-heading">Challenge Websites</h2>
         <ul class="two-col-list">
           <li><a href="https://masalakimchi.github.io/Medical-Image-Challenge-Compilations/tracker/index.html" target="_blank" rel="noopener">Medical Image Challenge Tracker</a></li>
-          <li><a href="https://grand-challenge.org/challenges/" target="_blank" rel="noopener">Grand Challenges</a></li>
+          <li><a href="https://grand-challenge.org/challenges/" target="_blank" rel="noopener">Grand Challenges</a> <span class="item-meta">(Benchmarks)</span></li>
           <li><a href="https://miccai.org/" target="_blank" rel="noopener">MICCAI</a></li>
-          <li><a href="https://mrixfields.chihucloud.com/2026/" target="_blank" rel="noopener">MRIxFields</a></li>
-          <li><a href="https://moody-challenge.physionet.org/2025/results/" target="_blank" rel="noopener">PhysioNet</a></li>
-          <li><a href="https://www.synapse.org/Synapse:syn64153130/wiki/630130" target="_blank" rel="noopener">Synapse</a></li>
-          <li><a href="https://www.kaggle.com/competitions" target="_blank" rel="noopener">Kaggle</a></li>
-          <li><a href="https://era-ai-biomed.github.io/amos/index.html" target="_blank" rel="noopener">AMOS</a></li>
+          <li><a href="https://mrixfields.chihucloud.com/2026/" target="_blank" rel="noopener">MRIxFields</a> <span class="item-meta">(2026 Challenge)</span></li>
+          <li><a href="https://moody-challenge.physionet.org/2025/results/" target="_blank" rel="noopener">PhysioNet</a> <span class="item-meta">(Challenge Results)</span></li>
+          <li><a href="https://www.synapse.org/Synapse:syn64153130/wiki/630130" target="_blank" rel="noopener">Synapse</a> <span class="item-meta">(Challenge Portal)</span></li>
+          <li><a href="https://www.kaggle.com/competitions" target="_blank" rel="noopener">Kaggle</a> <span class="item-meta">(Competitions)</span></li>
+          <li><a href="https://era-ai-biomed.github.io/amos/index.html" target="_blank" rel="noopener">AMOS</a> <span class="item-meta">(Abdominal Benchmark)</span></li>
           <li><a href="https://competitions.codalab.org/" target="_blank" rel="noopener">CodaLab</a></li>
-          <li><a href="https://github.com/medfm-flare/AwesomeBiomedicalAI/blob/main/Biomed-competition-top-solutions-2026.md" target="_blank" rel="noopener">Best Performers</a></li>
+          <li><a href="https://github.com/medfm-flare/AwesomeBiomedicalAI/blob/main/Biomed-competition-top-solutions-2026.md" target="_blank" rel="noopener">Best Performers</a> <span class="item-meta">(2026 Top Solutions)</span></li>
         </ul>
       </section>
 
@@ -124,16 +141,16 @@
         <ul class="two-col-list">
           <li><a href="https://mic-dct.dkfz.de/" target="_blank" rel="noopener">DKFZ-MIC Dataset Tracker</a></li>
           <li><a href="https://zenodo.org/" target="_blank" rel="noopener">Zenodo</a></li>
-          <li><a href="https://grand-challenge.org/" target="_blank" rel="noopener">Grand-Challenge</a></li>
-          <li><a href="https://www.cancerimagingarchive.net/" target="_blank" rel="noopener">TCIA (The Cancer Imaging Archive)</a></li>
+          <li><a href="https://grand-challenge.org/" target="_blank" rel="noopener">Grand Challenges</a> <span class="item-meta">(Portal)</span></li>
+          <li><a href="https://www.cancerimagingarchive.net/" target="_blank" rel="noopener">TCIA</a> <span class="item-meta">(The Cancer Imaging Archive)</span></li>
           <li><a href="https://huggingface.co/docs/datasets/index" target="_blank" rel="noopener">Hugging Face Datasets</a></li>
           <li><a href="https://archive.ics.uci.edu/" target="_blank" rel="noopener">UCI Machine Learning Repository</a></li>
           <li><a href="https://www.kaggle.com/datasets" target="_blank" rel="noopener">Kaggle Datasets</a></li>
-          <li><a href="https://physionet.org/" target="_blank" rel="noopener">PhysioNet</a></li>
-          <li><a href="https://www.synapse.org/Home:x" target="_blank" rel="noopener">Synapse</a></li>
+          <li><a href="https://physionet.org/" target="_blank" rel="noopener">PhysioNet</a> <span class="item-meta">(Open Data)</span></li>
+          <li><a href="https://www.synapse.org/Home:x" target="_blank" rel="noopener">Synapse</a> <span class="item-meta">(Data Portal)</span></li>
           <li><a href="https://aimi.stanford.edu/data" target="_blank" rel="noopener">Stanford AIMI</a></li>
           <li><a href="https://www.midrc.org/" target="_blank" rel="noopener">MIDRC</a></li>
-          <li><a href="https://www.zmic.org.cn/care_2025/" target="_blank" rel="noopener">ZMIC</a></li>
+          <li><a href="https://www.zmic.org.cn/care_2025/" target="_blank" rel="noopener">ZMIC</a> <span class="item-meta">(CARE Challenge Data)</span></li>
           <li><a href="https://www.ukbiobank.ac.uk/" target="_blank" rel="noopener">UK Biobank</a></li>
           <li><a href="https://fastmri.med.nyu.edu/" target="_blank" rel="noopener">fastMRI</a></li>
           <li><a href="https://intelligentimaging.ucsf.edu/services/medical-imaging-datasets" target="_blank" rel="noopener">UCSF Center for Intelligent Imaging</a></li>
@@ -175,6 +192,6 @@
       </div>
     </footer>
 
-    <script src="../assets/site-nav.js?v=1"></script>
+    <script src="../assets/site-nav.js?v=2"></script>
   </body>
 </html>

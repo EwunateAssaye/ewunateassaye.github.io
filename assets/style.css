@@ -52,6 +52,13 @@ a:hover {
   color: var(--accent-hover);
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
 img {
   max-width: 100%;
   height: auto;
@@ -117,14 +124,14 @@ img {
 .nav-dropdown {
   display: inline-flex;
   align-items: center;
+  gap: 2px;
 }
 
 .nav-chevron-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 7px 4px;
-  margin-left: -4px;
+  padding: 7px 5px;
   border: 0;
   border-radius: 6px;
   background: transparent;
@@ -420,6 +427,8 @@ img {
 }
 
 .page-header {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
   margin-bottom: 24px;
 }
 
@@ -542,6 +551,11 @@ ol.clean-list li:last-child {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  transition: border-color 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--border-strong);
 }
 
 .card h2,
@@ -551,8 +565,51 @@ ol.clean-list li:last-child {
   border: 0;
 }
 
+.card .pill-row {
+  margin-top: auto;
+  padding-top: 4px;
+}
+
 .card p:last-child {
   margin-bottom: 0;
+}
+
+.resource-card-list {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+.resource-card-list li {
+  margin-bottom: 6px;
+}
+
+.resource-card-list li:last-child {
+  margin-bottom: 0;
+}
+
+.item-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.annotated-list {
+  margin: 10px 0 18px;
+  padding-left: 22px;
+}
+
+.annotated-list li {
+  margin-bottom: 12px;
+}
+
+.annotated-list li:last-child {
+  margin-bottom: 0;
+}
+
+.item-desc {
+  margin-top: 2px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.5;
 }
 
 .badge {
@@ -707,8 +764,9 @@ ol.clean-list li:last-child {
 
 .footer-icons {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .social-link {

@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/style.css?v=1">
+    <link rel="stylesheet" href="assets/style.css?v=2">
     <title>Developed Tools: Ewunate Assaye Kassaw</title>
   </head>
   <body>
@@ -38,7 +38,17 @@
               </ul>
             </li>
             <li class="nav-item"><a class="nav-link" href="publications.html">Publications</a></li>
-            <li class="nav-item"><a class="nav-link" href="resources/index.html">Resources</a></li>
+            <li class="nav-item nav-dropdown" data-open="false">
+              <a class="nav-link" href="resources/index.html">Resources</a>
+              <button type="button" class="nav-chevron-btn" data-dropdown-toggle aria-label="Toggle resources submenu" aria-haspopup="true" aria-expanded="false">
+                <svg class="nav-chevron" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-link" href="resources/index.html">Websites &amp; Links</a></li>
+                <li><a class="dropdown-link" href="resources/challenge-websites.html">Challenges &amp; Datasets</a></li>
+                <li><a class="dropdown-link" href="resources/interesting-research.html">Interesting Research</a></li>
+              </ul>
+            </li>
             <li class="nav-item"><a class="nav-link" href="extracurricular-activities.html">Activities</a></li>
           </ul>
         </nav>
@@ -73,7 +83,14 @@
           </ul>
         </li>
         <li><a class="" href="publications.html">Publications</a></li>
-        <li><a class="" href="resources/index.html">Resources</a></li>
+        <li>
+          <a class="" href="resources/index.html">Resources</a>
+          <ul class="mobile-sub-list">
+            <li><a class="" href="resources/index.html">Websites &amp; Links</a></li>
+            <li><a class="" href="resources/challenge-websites.html">Challenges &amp; Datasets</a></li>
+            <li><a class="" href="resources/interesting-research.html">Interesting Research</a></li>
+          </ul>
+        </li>
         <li><a class="" href="extracurricular-activities.html">Activities</a></li>
       </ul>
     </aside>
@@ -166,6 +183,6 @@
       </div>
     </footer>
 
-    <script src="assets/site-nav.js?v=1"></script>
+    <script src="assets/site-nav.js?v=2"></script>
   </body>
 </html>

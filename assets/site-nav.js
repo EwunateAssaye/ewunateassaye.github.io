@@ -100,7 +100,7 @@
       {
         title: 'Resources: Websites, Conferences & Tutorials',
         url: prefix + 'resources/index.html',
-        keywords: 'Marie Sklodowska-Curie Actions AFRICAAI NeurIPS ICML ICLR CVPR ICCV MIDL ECCV CVIP IPMI CARS IPCAI RSNA MICCAI ISMRM ISBI MIUA SPIE SIIM SpringerLink Wiley Taylor Francis IEEE Elsevier MDPI Scimago SJR JANE MRI Master Radiopaedia Radiology Masterclass SPARK Academy'
+        keywords: 'Marie Sklodowska-Curie Actions AFRICAI NeurIPS ICML ICLR CVPR ICCV MIDL ECCV CVIP IPMI CARS IPCAI RSNA MICCAI ISMRM ISBI MIUA SPIE SIIM SpringerLink Wiley Taylor Francis IEEE Elsevier MDPI Scimago SJR JANE MRI Master Radiopaedia Radiology Masterclass SPARK Academy'
       },
       {
         title: 'Resources: Challenges & Dataset Repositories',
@@ -144,6 +144,8 @@
         setSearchOpen(false);
         Array.prototype.forEach.call(dropdowns, function (w) {
           w.setAttribute('data-open', 'false');
+          var t = w.querySelector('[data-dropdown-toggle]');
+          if (t) t.setAttribute('aria-expanded', 'false');
         });
       }
     });
