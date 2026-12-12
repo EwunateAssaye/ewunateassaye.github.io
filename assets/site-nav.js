@@ -80,7 +80,7 @@
       {
         title: 'MedImgAnnotator',
         url: prefix + 'developed-tools/medimgannotator.html',
-        keywords: 'MedImgAnnotator batch-wise medical image annotation preprocessing Python plugins MICCAI 2026 CARE Liver Challenge 7093 MRI volumes GitHub arXiv'
+        keywords: 'MedImgAnnotator batch-wise medical image annotation preprocessing Python plugins MICCAI 2026 CARE Liver Challenge 7093 multi-modal MRI scans scanners GitHub arXiv'
       },
       {
         title: 'Medication Non-Adherence Classifier',
