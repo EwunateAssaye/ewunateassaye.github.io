@@ -80,7 +80,7 @@
       {
         title: 'MedImgAnnotator',
         url: prefix + 'developed-tools/medimgannotator.html',
-        keywords: 'MedImgAnnotator batch-wise medical image annotation preprocessing Python plugins MICCAI 2026 CARE Liver Challenge 7093 MR volumes GitHub arXiv'
+        keywords: 'MedImgAnnotator batch-wise medical image annotation preprocessing Python plugins MICCAI 2026 CARE Liver Challenge 7093 MRI volumes GitHub arXiv'
       },
       {
         title: 'Medication Non-Adherence Classifier',
@@ -115,7 +115,7 @@
       {
         title: 'Extracurricular Activities',
         url: prefix + 'extracurricular-activities.html',
-        keywords: 'Cycling India Gate Leopard Hills Running Strava Hiking Himachal Pradesh Simien Mountains Ethiopia Football IIT Delhi Basketball'
+        keywords: 'Cycling New Delhi Leopard Hills Running Strava Hiking Himachal Pradesh Simien Mountains Ethiopia Football IIT Delhi Basketball'
       }
     ];
 
