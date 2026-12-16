@@ -70,7 +70,7 @@
       {
         title: 'Awards & Honors',
         url: prefix + 'awards.html',
-        keywords: 'MICCAI 2026 CARE Challenge Liver Segmentation Best Performance Award CARE-Liver LiSeg Ewunate@MedImg MICCAI 2025 BraTS Lighthouse Challenge 1st Place Tumor Progression MedImg_SK'
+        keywords: 'MICCAI 2026 CARE Challenge Liver Segmentation Best Performance Award CARE-Liver LiSeg Ewunate@MedImg MICCAI 2025 BraTS Lighthouse Challenge 1st Place Tumor Progression MedImg_SK MedImgAnnotator copyright application SW-57136/2026-CO'
       },
       {
         title: 'Developed Tools: Overview',
